@@ -1,0 +1,280 @@
+{
+ "slabs": {
+  "keys": {
+   "rect": [
+    24,
+    22,
+    1232,
+    590
+   ],
+   "quad": [
+    [
+     37.51,
+     27.04
+    ],
+    [
+     1242.49,
+     27.04
+    ],
+    [
+     1246.21,
+     599.59
+    ],
+    [
+     33.79,
+     599.59
+    ]
+   ]
+  }
+ },
+ "knobs": {},
+ "leds": {},
+ "keys": {
+  "keys Engage": [
+   269.12,
+   223.93
+  ],
+  "keys Macro Hold": [
+   268.7,
+   326.82
+  ],
+  "keys Tails": [
+   268.29,
+   429.94
+  ],
+  "keys Freeze": [
+   267.88,
+   533.29
+  ],
+  "keys Mix Mode": [
+   640.0,
+   223.93
+  ],
+  "keys Pre Half": [
+   640.0,
+   326.82
+  ],
+  "keys Grains": [
+   640.0,
+   429.94
+  ],
+  "keys Auto Vowel": [
+   640.0,
+   533.29
+  ],
+  "keys Fluctuate": [
+   1010.88,
+   223.93
+  ],
+  "keys Sync": [
+   1011.3,
+   326.82
+  ]
+ },
+ "toggles": {},
+ "stomps": {},
+ "faders": {},
+ "camera": {
+  "tilt": 8.5,
+  "dist": 110.0,
+  "zoom": 0.985,
+  "sx": 0.0,
+  "sy": -0.01
+ },
+ "tilt": 8.5,
+ "extent": [
+  33.79,
+  27.04,
+  1246.21,
+  605.18
+ ],
+ "hidden_text": [],
+ "patches": {
+  "key_keys Engage": {
+   "file": "key_keys_engage.png",
+   "frames": 2,
+   "box": [
+    204,
+    187,
+    131,
+    73
+   ]
+  },
+  "key_keys Macro Hold": {
+   "file": "key_keys_macro_hold.png",
+   "frames": 2,
+   "box": [
+    203,
+    290,
+    131,
+    73
+   ]
+  },
+  "key_keys Tails": {
+   "file": "key_keys_tails.png",
+   "frames": 2,
+   "box": [
+    203,
+    393,
+    131,
+    73
+   ]
+  },
+  "key_keys Freeze": {
+   "file": "key_keys_freeze.png",
+   "frames": 2,
+   "box": [
+    202,
+    497,
+    131,
+    73
+   ]
+  },
+  "key_keys Mix Mode": {
+   "file": "key_keys_mix_mode.png",
+   "frames": 2,
+   "box": [
+    574,
+    187,
+    131,
+    73
+   ]
+  },
+  "key_keys Pre Half": {
+   "file": "key_keys_pre_half.png",
+   "frames": 2,
+   "box": [
+    574,
+    290,
+    131,
+    73
+   ]
+  },
+  "key_keys Grains": {
+   "file": "key_keys_grains.png",
+   "frames": 2,
+   "box": [
+    574,
+    393,
+    131,
+    73
+   ]
+  },
+  "key_keys Auto Vowel": {
+   "file": "key_keys_auto_vowel.png",
+   "frames": 2,
+   "box": [
+    574,
+    497,
+    131,
+    73
+   ]
+  },
+  "key_keys Fluctuate": {
+   "file": "key_keys_fluctuate.png",
+   "frames": 2,
+   "box": [
+    945,
+    187,
+    131,
+    73
+   ]
+  },
+  "key_keys Sync": {
+   "file": "key_keys_sync.png",
+   "frames": 2,
+   "box": [
+    946,
+    290,
+    131,
+    73
+   ]
+  }
+ },
+ "texts": [
+  [
+   1133.1,
+   53.2,
+   1215.5,
+   83.9
+  ],
+  [
+   207.2,
+   130.4,
+   245.0,
+   143.9
+  ],
+  [
+   577.3,
+   130.4,
+   754.3,
+   143.9
+  ],
+  [
+   947.5,
+   130.4,
+   994.8,
+   143.9
+  ],
+  [
+   207.0,
+   183.4,
+   273.3,
+   195.3
+  ],
+  [
+   206.5,
+   286.1,
+   305.0,
+   298.0
+  ],
+  [
+   206.0,
+   389.0,
+   241.3,
+   400.9
+  ],
+  [
+   205.5,
+   492.2,
+   259.3,
+   504.1
+  ],
+  [
+   577.3,
+   183.4,
+   664.7,
+   195.3
+  ],
+  [
+   577.2,
+   286.1,
+   643.2,
+   298.0
+  ],
+  [
+   577.2,
+   389.0,
+   630.9,
+   400.9
+  ],
+  [
+   577.1,
+   492.2,
+   672.4,
+   504.1
+  ],
+  [
+   947.6,
+   183.4,
+   1026.3,
+   195.3
+  ],
+  [
+   948.0,
+   286.1,
+   987.7,
+   298.0
+  ]
+ ]
+}

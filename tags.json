@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "abbotz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["delay", "reverb", "formant", "choir", "stereo", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "reverb", "stereo"],
+  "vst3": "Fx|Delay"
+}
